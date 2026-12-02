@@ -1,0 +1,6 @@
+{
+  "name": "LPK Yotsu Bagumi Medan",
+  "description": "Lembaga Pelatihan Keterampilan Bahasa & Budaya Kerja Jepang resmi di Medan, Deli Serdang. Program Ginou Jisshuu (Magang) dan Tokutei Ginou.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
